@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>农产品供应链成本拆解器</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>农产品供应链成本拆解器</h1>
+    <p class="sub">瓜农 <b>2毛</b>，超市 <b>3块</b>——那中间的差价，被谁吃了？</p>
+  </header>
+
+  <div class="card controls">
+    <div class="row3">
+      <div class="field">
+        <label>商品</label>
+        <select id="sel-product"></select>
+      </div>
+      <div class="field">
+        <label>产地</label>
+        <select id="sel-origin"></select>
+      </div>
+      <div class="field">
+        <label>目标城市</label>
+        <select id="sel-city"></select>
+      </div>
+    </div>
+    <button id="btn-go">拆解 →</button>
+  </div>
+
+  <div id="result" style="display:none">
+    <!-- 摘要 -->
+    <div class="card" id="summary-card"></div>
+
+    <!-- 瀑布图 -->
+    <div class="card">
+      <h2>成本瀑布图</h2>
+      <div id="waterfall"></div>
+    </div>
+
+    <!-- 差价归因 -->
+    <div class="card">
+      <h2>那些差价，到底被谁吃了？</h2>
+      <div id="attribution"></div>
+    </div>
+
+    <!-- 反事实 -->
+    <div class="card">
+      <h2>反事实模拟：消灭各环节，价格会降多少？</h2>
+      <div id="counterfactual"></div>
+    </div>
+
+    <!-- 渠道对比 -->
+    <div class="card">
+      <h2>三种渠道，哪个真的最便宜？</h2>
+      <div id="channel"></div>
+    </div>
+  </div>
+
+  <footer>
+    数据来源：农业农村部批发价格监测 / 2026生鲜供应链报告 / 交通运输部物流数据 ·
+    <a href="https://github.com/wei011/produce-chain" target="_blank">GitHub wei011/produce-chain</a> · MIT · 零依赖
+  </footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
